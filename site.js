@@ -80,7 +80,7 @@ if (motion) {
       child.style.setProperty('--d', i % 6);
     });
   }));
-  document.querySelectorAll('.job, .tools, .grph, .ab .ph, .lead').forEach((el) => el.classList.add('reveal'));
+  document.querySelectorAll('.job, .qa, .tools, .grph, .ab .ph, .lead').forEach((el) => el.classList.add('reveal'));
 
   const countUp = (el) => {
     const match = el.textContent.match(/^(\D*)(\d+(?:\.\d+)?)(.*)$/);

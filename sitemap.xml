@@ -1,2 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.nafeel.in/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url>
+<loc>https://www.nafeel.in/</loc>
+<lastmod>2026-12-28</lastmod>
+<image:image><image:loc>https://www.nafeel.in/images/nafeel-nazumudeen.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/dental-implants.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/eid-al-adha.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/precision-in-treatment.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/flexible-dentures.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/dental-braces.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/hajj-umrah-vaccination.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/dental-crowns.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/physiotherapy-jebel-ali.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/dental-specialists-deira.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/celina-yacht-charter.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/hero-motorbikes.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/nafeel-portrait-1.webp</image:loc></image:image>
+<image:image><image:loc>https://www.nafeel.in/images/nafeel-portrait-3.webp</image:loc></image:image>
+<video:video><video:thumbnail_loc>https://www.nafeel.in/images/reel-christmas.webp</video:thumbnail_loc><video:title>Christmas at the clinic</video:title><video:description>Animated story for Dr. Sai Ganesh Medical Centre</video:description><video:content_loc>https://www.nafeel.in/video/christmas.mp4</video:content_loc><video:duration>38</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://www.nafeel.in/images/reel-dental-cleaning.webp</video:thumbnail_loc><video:title>Dental cleaning offer</video:title><video:description>Ad for Dr. Sai Ganesh Medical Centre</video:description><video:content_loc>https://www.nafeel.in/video/dental-cleaning.mp4</video:content_loc><video:duration>16</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://www.nafeel.in/images/reel-veneers.webp</video:thumbnail_loc><video:title>Are veneers for you?</video:title><video:description>Doctor explainer for Dr. Sai Ganesh Medical Centre</video:description><video:content_loc>https://www.nafeel.in/video/veneers.mp4</video:content_loc><video:duration>89</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://www.nafeel.in/images/reel-cavities-in-children.webp</video:thumbnail_loc><video:title>Cavities in children</video:title><video:description>Doctor explainer for Dr. Sai Ganesh Medical Centre</video:description><video:content_loc>https://www.nafeel.in/video/cavities-in-children.mp4</video:content_loc><video:duration>57</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://www.nafeel.in/images/reel-patient-testimonial.webp</video:thumbnail_loc><video:title>Patient testimonial</video:title><video:description>Patient interview for Dr. Sai Ganesh Medical Centre</video:description><video:content_loc>https://www.nafeel.in/video/patient-testimonial.mp4</video:content_loc><video:duration>27</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://www.nafeel.in/images/reel-chipped-tooth.webp</video:thumbnail_loc><video:title>Chipped tooth repair</video:title><video:description>Treatment story for Dr. Sai Ganesh Medical Centre</video:description><video:content_loc>https://www.nafeel.in/video/chipped-tooth.mp4</video:content_loc><video:duration>19</video:duration></video:video>
+</url>
+</urlset>
